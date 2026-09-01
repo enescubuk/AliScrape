@@ -1,0 +1,15 @@
+# derlenmis / vendor kod — graf disi
+*.min.js
+*.min.css
+*.bundle.js
+*.map
+dist/
+build/
+out/
+vendor/
+coverage/
+**/public/assets/
+static/xterm*
+node_modules/
+.venv/
+graphify-out/
